@@ -1,6 +1,6 @@
-package com.demo.model;
+package com.studentmvc.model;
 
-import com.demo.DatabaseConnection;
+import com.studentmvc.DatabaseConnection;
 
 import java.sql.*;
 import java.util.ArrayList;

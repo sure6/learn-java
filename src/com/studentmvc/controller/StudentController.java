@@ -1,8 +1,8 @@
-package com.demo.controller;
+package com.studentmvc.controller;
 
-import com.demo.model.Student;
-import com.demo.model.StudentDAO;
-import com.demo.view.StudentView;
+import com.studentmvc.model.Student;
+import com.studentmvc.model.StudentDAO;
+import com.studentmvc.view.StudentView;
 
 import javax.swing.*;
 import java.awt.event.ActionEvent;

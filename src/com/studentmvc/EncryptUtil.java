@@ -1,4 +1,4 @@
-package com.demo;
+package com.studentmvc;
 
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;

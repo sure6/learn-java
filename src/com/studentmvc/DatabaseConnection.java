@@ -1,4 +1,4 @@
-package com.demo;
+package com.studentmvc;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

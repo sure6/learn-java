@@ -1,4 +1,4 @@
-package com.demo;
+package com.studentmvc;
 
 
 import javax.swing.*;
@@ -10,7 +10,7 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.io.PrintWriter;
 
-import static com.demo.EncryptUtil.encryptPassword;
+import static com.studentmvc.EncryptUtil.encryptPassword;
 
 
 public class RegistationFrame extends JFrame {

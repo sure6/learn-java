@@ -1,7 +1,7 @@
-package com.demo.view;
+package com.studentmvc.view;
 
 
-import com.demo.model.Student;
+import com.studentmvc.model.Student;
 
 import javax.swing.*;
 import java.awt.*;

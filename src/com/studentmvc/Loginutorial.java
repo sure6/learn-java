@@ -1,20 +1,19 @@
-package com.demo;
+package com.studentmvc;
 
-import com.demo.controller.StudentController;
-import com.demo.model.StudentDAO;
-import com.demo.view.StudentView;
+import com.studentmvc.controller.StudentController;
+import com.studentmvc.model.StudentDAO;
+import com.studentmvc.view.StudentView;
 
 import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.io.BufferedReader;
-import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
 
-import static com.demo.EncryptUtil.encryptPassword;
-import static com.demo.RegistationFrame.USER_DATA_FILE;
+import static com.studentmvc.EncryptUtil.encryptPassword;
+import static com.studentmvc.RegistationFrame.USER_DATA_FILE;
 
 // step 1 这个类具有窗口属性 自定义一个类继承JFrame
 public class Loginutorial extends JFrame {

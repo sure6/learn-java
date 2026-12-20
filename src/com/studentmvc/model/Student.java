@@ -1,4 +1,4 @@
-package com.demo.model;
+package com.studentmvc.model;
 
 public class Student {
     private String id;// 定义学生id
